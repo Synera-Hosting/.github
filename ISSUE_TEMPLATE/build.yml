@@ -1,0 +1,24 @@
+name: "Build"
+description: "Something new: a service, host, module or feature."
+title: "[Build] "
+labels: ["build"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: One paragraph. What is wanted or what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: The calls or commands and what they returned, with the time. No secret values, only names.
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The service-side check that proves it is finished.
+    validations:
+      required: true
